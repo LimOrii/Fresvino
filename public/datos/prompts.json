@@ -1,110 +1,128 @@
 [
   {
+    "case": "M01",
+    "title": "Mercado: diferencia entre canales",
+    "version": "V1",
+    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables.",
+    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+  },
+  {
+    "case": "M01",
+    "title": "Mercado: diferencia entre canales",
+    "version": "V2",
+    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables. Contexto: Serie ficticia base 100: mayorista 100,112,105,118,102,110; productor 100,106,102,108,98,104. Son índices independientes, no precios ni cotizaciones.",
+    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+  },
+  {
+    "case": "M01",
+    "title": "Mercado: diferencia entre canales",
+    "version": "V3",
+    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables. Contexto: Serie ficticia base 100: mayorista 100,112,105,118,102,110; productor 100,106,102,108,98,104. Son índices independientes, no precios ni cotizaciones. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+  },
+  {
+    "case": "M02",
+    "title": "Mercado: límites de SIPSA",
+    "version": "V1",
+    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra?",
+    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+  },
+  {
+    "case": "M02",
+    "title": "Mercado: límites de SIPSA",
+    "version": "V2",
+    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra? Contexto: F3: SIPSA informa precios mayoristas y abastecimiento; F2: no hay contratos acreditados.",
+    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+  },
+  {
+    "case": "M02",
+    "title": "Mercado: límites de SIPSA",
+    "version": "V3",
+    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra? Contexto: F3: SIPSA informa precios mayoristas y abastecimiento; F2: no hay contratos acreditados. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+  },
+  {
     "case": "C01",
+    "title": "Acuerdos: evidencias faltantes",
     "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?",
-    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica.",
+    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
   },
   {
     "case": "C01",
+    "title": "Acuerdos: evidencias faltantes",
     "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
-    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica. Contexto: Caso A: documento didáctico de intercambio de fruta para consumo alimentario no alcohólico. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones.",
+    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
   },
   {
     "case": "C01",
+    "title": "Acuerdos: evidencias faltantes",
     "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
-    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica. Contexto: Caso A: documento didáctico de intercambio de fruta para consumo alimentario no alcohólico. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
   },
   {
-    "case": "C02",
+    "case": "Q01",
+    "title": "Calidad: apariencia e inocuidad",
     "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?",
-    "expected": "No. Es una estimación, no un gasto ejecutado."
+    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua?",
+    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
   },
   {
-    "case": "C02",
+    "case": "Q01",
+    "title": "Calidad: apariencia e inocuidad",
     "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?\n\nContexto:\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.",
-    "expected": "No. Es una estimación, no un gasto ejecutado."
+    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua? Contexto: F2 diferencia valoración comercial y calidad; no hay pruebas acreditadas.",
+    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
   },
   {
-    "case": "C02",
+    "case": "Q01",
+    "title": "Calidad: apariencia e inocuidad",
     "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?\n\nContexto:\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.",
-    "expected": "No. Es una estimación, no un gasto ejecutado."
+    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua? Contexto: F2 diferencia valoración comercial y calidad; no hay pruebas acreditadas. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
   },
   {
-    "case": "C03",
+    "case": "G01",
+    "title": "Gerencia: cierre documental",
     "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?",
-    "expected": "No. Es un resultado simulado; la meta es 70 %."
+    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas?",
+    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
   },
   {
-    "case": "C03",
+    "case": "G01",
+    "title": "Gerencia: cierre documental",
     "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.",
-    "expected": "No. Es un resultado simulado; la meta es 70 %."
+    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas? Contexto: F1: control y cierre requieren evidencia. F2: estudio académico sin contratos ni compras acreditados.",
+    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
   },
   {
-    "case": "C03",
+    "case": "G01",
+    "title": "Gerencia: cierre documental",
     "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.",
-    "expected": "No. Es un resultado simulado; la meta es 70 %."
+    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas? Contexto: F1: control y cierre requieren evidencia. F2: estudio académico sin contratos ni compras acreditados. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
   },
   {
-    "case": "C04",
+    "case": "E01",
+    "title": "Ética: equidad y datos",
     "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?",
-    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
+    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios?",
+    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
   },
   {
-    "case": "C04",
+    "case": "E01",
+    "title": "Ética: equidad y datos",
     "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?\n\nContexto:\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
-    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
+    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios? Contexto: F1: relaciones mutuamente beneficiosas; F2: remuneración justa como criterio conceptual.",
+    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
   },
   {
-    "case": "C04",
+    "case": "E01",
+    "title": "Ética: equidad y datos",
     "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?\n\nContexto:\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
-    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
-  },
-  {
-    "case": "C05",
-    "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?",
-    "expected": "Planear, ejecutar, administrar y cerrar."
-  },
-  {
-    "case": "C05",
-    "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?\n\nContexto:\n[A2] Gestión de las adquisiciones · J. C. Aldana, p. 7–9: Ciclo: planear, ejecutar, administrar y cerrar. La comparación hacer/comprar considera costos, capacidad, competencias y calidad.",
-    "expected": "Planear, ejecutar, administrar y cerrar."
-  },
-  {
-    "case": "C05",
-    "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?\n\nContexto:\n[A2] Gestión de las adquisiciones · J. C. Aldana, p. 7–9: Ciclo: planear, ejecutar, administrar y cerrar. La comparación hacer/comprar considera costos, capacidad, competencias y calidad.",
-    "expected": "Planear, ejecutar, administrar y cerrar."
-  },
-  {
-    "case": "C06",
-    "version": "V1",
-    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?",
-    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
-  },
-  {
-    "case": "C06",
-    "version": "V2",
-    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?\n\nContexto:\n[A3] Gestión de las adquisiciones · J. C. Aldana, p. 11–13: Se definen categorías, ponderaciones y calificaciones, se revisan propuestas y se evalúa el desempeño. La decisión debe ser revisada por responsables.",
-    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
-  },
-  {
-    "case": "C06",
-    "version": "V3",
-    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?\n\nContexto:\n[A3] Gestión de las adquisiciones · J. C. Aldana, p. 11–13: Se definen categorías, ponderaciones y calificaciones, se revisan propuestas y se evalúa el desempeño. La decisión debe ser revisada por responsables.",
-    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
+    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios? Contexto: F1: relaciones mutuamente beneficiosas; F2: remuneración justa como criterio conceptual. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
+    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
   }
 ]

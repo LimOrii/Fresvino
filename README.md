@@ -1,29 +1,25 @@
-# Fresvino · Procurement OS — By Daniela
-Versión 2.0 | Prototipo académico de gerencia de adquisiciones. Fresvino se usa exclusivamente como caso documental; las herramientas de adquisición simulan recursos académicos no restringidos. No compra, negocia ni autoriza operaciones reales.
+# Fresvino · Agro Intelligence — By Daniela
 
-## Publicación en 3 pasos (GitHub → Netlify)
-1. Descomprime este ZIP y sube **todo su contenido** a la raíz de un repositorio GitHub. Conserva `public/`, `netlify/`, `netlify.toml`, `package.json`, `tests/` y README. No actives GitHub Pages: GitHub será el repositorio.
-2. En https://app.netlify.com/ selecciona Add new project → Import an existing project → GitHub. Autoriza el repositorio. Deja la rama `main`, el directorio base vacío, sin comando de compilación y `public` como directorio de publicación (netlify.toml lo declara). Selecciona Deploy. Las funciones están en `netlify/functions`.
-3. Abre la URL de producción `.netlify.app` que Netlify genere. En Copiloto / Prompt Lab elige GPT-4.1 mini, pulsa Comprobar conexión y después Consultar LLM en vivo. No se requiere una clave personal de OpenAI ni introducir un endpoint. Si no detecta el gateway, comprueba que el equipo esté en plan basado en créditos, AI Features esté activo y que exista un despliegue de producción; vuelve a desplegar si es necesario. El estado configurado solo verifica variables; una respuesta real verifica inferencia. Si falla, revisa logs de Functions y créditos. Comparte la URL con el profesor después de probarla.
+Versión 3.0. Laboratorio académico de gerencia de adquisiciones, con cuatro pantallas guiadas: Mercado, Acuerdos, Calidad y Agente IA. Los ejercicios son ficticios y se circunscriben a alimentación no alcohólica; el caso Fresvino es una referencia documental. No incluye cotizaciones reales, contratación, compras ni certificación sanitaria.
 
-## Consumo y acceso
-Netlify inyecta las variables de proveedor y URL en las funciones del servidor; no las pongas en GitHub. El consumo de IA se factura en créditos de Netlify, no en ChatGPT Plus. El responsable autorizado debe revisar el saldo y evitar recargas inesperadas. Cada llamada genera una respuesta corta; no se ejecutan consultas automáticamente al cargar. Se incluye rateLimit de 10 solicitudes/minuto por IP/dominio (verificar disponibilidad y aplicación en el plan). No es una garantía de cuota global. Si deseas restringir el acceso al LLM, configura la variable de entorno `DEMO_CODE` en Netlify (solo servidor), vuelve a desplegar y comparte el código por separado con el docente. No es una clave API. La página estática y la documentación resumida son públicas; no incluyas documentos privados ni datos personales. El modo local siempre funciona sin API.
+## Actualizar el repositorio existente
+1. Descomprime el ZIP en una carpeta temporal. Copia su contenido a tu carpeta de trabajo Fresvino, reemplazando los archivos existentes. Conserva `.git`. No copies este ZIP dentro del repositorio.
+2. Abre PowerShell en esa carpeta. Ejecuta `git add .`, `git commit -m "Agro Intelligence v3"`, `git push origin main`.
+3. Netlify vuelve a desplegar si el repositorio está vinculado y el despliegue continuo activo. Conserva `public` como directorio de publicación y `netlify/functions` como directorio de funciones. No requiere un comando de build.
+4. Abre el sitio, selecciona Agente IA y pulsa Comprobar conexión. Luego consulta un caso. AI Gateway debe estar habilitado en el equipo y disponer de créditos; no se garantiza que esté activo hasta comprobar el despliegue.
 
-## Demostración
-- Panel: presupuesto de referencia $269.719 COP frente al presupuesto ficticio de matriz $105.000 COP.
-- Planificar: cambia P01 de 25.000 a 30.000; total esperado 110.000. Registrar hacer/comprar.
-- Ejecutar: comparar alternativas ficticias (B = 88/100 con pesos iniciales). Cambiar pesos y guardar decisión.
-- Administrar: registrar gasto ficticio; Cierre: marcar evidencias simuladas, sin afirmar cierre real de Fresvino.
-- Copiloto: selecciona C01 y V1; consulta GPT. Repite V2 y V3. Repite V3 para medir consistencia y, si hay créditos, cambia a Gemini o Claude. Solo casos guiados (6), 3 versiones (18 prompts); no es chat abierto. Las consultas usan los prompts predefinidos del servidor y reglas de alcance comunes. No se envían matrices editadas ni datos personales. El lote de 18 prompts es local y no consume IA.
-- Validación: ejecuta las 13 pruebas del motor, revisa manualmente respuestas contra la conclusión esperada, fuentes y límites. No contar respuestas locales o fixtures como generativas. Exporta el JSON y captura las respuestas reales de producción para completar la evidencia del informe.
-- Auditoría: exporta matriz CSV y respaldo JSON. Los datos son propios de cada navegador y no están sincronizados; no hay recuperación desde la UI ni registro inmutable.
+## Datos y funcionamiento
+- `public/datos/conocimiento.json`: referencias y casos ficticios. `public/datos/prompts.json`: seis casos y tres versiones. El HTML contiene copias embebidas para funcionar también al abrirlo localmente; si cambias estos datos, actualiza las copias en el HTML.
+- El historial se guarda en localStorage por navegador; se puede descargar en JSON. No se envía el historial ni se sincroniza entre usuarios.
+- `/api/agente` recibe exclusivamente identificadores de casos, versiones y modelos autorizados. La función usa las variables inyectadas por AI Gateway. No hay claves en el HTML. GET informa de presencia de variables; POST prueba la inferencia. El código de demostración opcional `DEMO_CODE` se configura como variable de entorno en Netlify, no en GitHub. La función incluye un límite de solicitudes; verificar su aplicación en el despliegue. No publicar datos privados.
+- La referencia local no es IA generativa. El mock de transporte y las pruebas de proveedor tampoco son resultados reales.
 
-## Verificación técnica
-`npm test` (Node 22) ejecuta 12 pruebas del handler con respuestas simuladas; no consume API. `tests/test_browser.py` es una prueba Playwright del HTML con doble de almacenamiento y transporte; requiere Python, Playwright y Chromium (ajustar ejecutable si cambia). El código no ha sido publicado en una cuenta Netlify desde este entorno. Prueba de inferencia, rate limit efectivo y persistencia en origen desplegado pendientes.
+## Evaluación
+`npm test` con Node 22 ejecuta 12 pruebas simuladas del backend. `python tests/test_browser.py` requiere Playwright y Chromium; el script usa set_content, sustitutos de almacenamiento y fetch por restricciones del entorno de prueba. Se verificaron 14 condiciones de interfaz. El uso real de IA requiere comprobación desde Netlify. Para validar, repetir las versiones V1/V2/V3 del mismo caso, revisar contra el criterio y guardar/exportar el historial.
 
 ## Referencias
-- Juan Carlos Aldana B., Gestión de las adquisiciones, diapositivas 4–5, 7–9, 11–13, 16–17.
-- Tercera entrega Fresvino, pp. 3–10. Evaluación Final GGP, pp. 12–13.
-- Netlify AI Gateway: https://docs.netlify.com/build/ai-gateway/overview/
-- Netlify Functions: https://docs.netlify.com/build/functions/get-started/
-- Rate limiting: https://docs.netlify.com/manage/security/secure-access-to-sites/rate-limiting/
+- Juan Carlos Aldana B., Gestión de las Adquisiciones, pp. 4–7, 13, 16–17.
+- Tercera entrega Fresvino, pp. 3, 6–7, 8–9.
+- Evaluación Final, GGP, pp. 4, 12–13.
+- DANE, SIPSA (referencia metodológica, no fuente de los números ficticios).
+- https://docs.netlify.com/build/ai-gateway/overview/

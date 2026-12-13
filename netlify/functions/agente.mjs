@@ -1,7 +1,7 @@
 import cases from '../../public/datos/prompts.json' with { type: 'json' };
 export const config = {path:'/api/agente',rateLimit:{windowLimit:10,windowSize:60,aggregateBy:['ip','domain']}};
 const models={openai:'gpt-4.1-mini',gemini:'gemini-flash-lite-latest',claude:'claude-haiku-4-5'};
-const system='Eres un asistente de análisis académico de gerencia de adquisiciones. Solo análisis documental de Fresvino y simulaciones de recursos académicos no restringidos. No generes instrucciones de producción, adquisición de insumos para bebidas alcohólicas ni comercialización. No autorices operaciones, no inventes datos ni afirmes que una simulación es real. No solicites datos personales. Responde en español de manera breve.';
+const system='Eres un asistente académico de economía agrícola y gerencia de adquisiciones. Analiza solamente casos ficticios de alimentos no alcohólicos y documentación metodológica. No facilites compras reales, contratos ejecutables, selección de proveedores reales ni adquisición de insumos para bebidas alcohólicas. No certifiques inocuidad. Distingue fuentes, datos simulados y evidencia faltante. Responde en español, breve, con hallazgos, límites y validación humana.';
 const json=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 function provider(id,env){const vars={openai:['OPENAI_BASE_URL','OPENAI_API_KEY'],gemini:['GOOGLE_GEMINI_BASE_URL','GEMINI_API_KEY'],claude:['ANTHROPIC_BASE_URL','ANTHROPIC_API_KEY']}[id];return {base:env[vars[0]]?.replace(/\/+$/,''),key:env[vars[1]]};}
 function versioned(base,v){return base.endsWith('/'+v)?base:base+'/'+v}
