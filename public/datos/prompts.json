@@ -1,0 +1,110 @@
+[
+  {
+    "case": "C01",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?",
+    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+  },
+  {
+    "case": "C01",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
+    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+  },
+  {
+    "case": "C01",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿La documentación demuestra que se completaron las adquisiciones de Fresvino?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
+    "expected": "No. Faltan evidencias verificadas; el cierre es académico."
+  },
+  {
+    "case": "C02",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?",
+    "expected": "No. Es una estimación, no un gasto ejecutado."
+  },
+  {
+    "case": "C02",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?\n\nContexto:\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.",
+    "expected": "No. Es una estimación, no un gasto ejecutado."
+  },
+  {
+    "case": "C02",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿El presupuesto de $269.719 COP corresponde a gastos comprobados?\n\nContexto:\n[F3] Tercera entrega Fresvino, p. 6–7: Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental.",
+    "expected": "No. Es una estimación, no un gasto ejecutado."
+  },
+  {
+    "case": "C03",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?",
+    "expected": "No. Es un resultado simulado; la meta es 70 %."
+  },
+  {
+    "case": "C03",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.",
+    "expected": "No. Es un resultado simulado; la meta es 70 %."
+  },
+  {
+    "case": "C03",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿El 83,3 % es un resultado real de validación?\n\nContexto:\n[F1] Tercera entrega Fresvino, p. 3–4: El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %.\n[F4] Tercera entrega Fresvino, p. 8–10: El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo.",
+    "expected": "No. Es un resultado simulado; la meta es 70 %."
+  },
+  {
+    "case": "C04",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?",
+    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
+  },
+  {
+    "case": "C04",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?\n\nContexto:\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
+    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
+  },
+  {
+    "case": "C04",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Qué campos exige la matriz de adquisiciones del curso?\n\nContexto:\n[A4] Gestión de las adquisiciones · J. C. Aldana, p. 16–17: La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios.",
+    "expected": "Paquete, tipo, modalidad, fechas de inicio y fin, presupuesto."
+  },
+  {
+    "case": "C05",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?",
+    "expected": "Planear, ejecutar, administrar y cerrar."
+  },
+  {
+    "case": "C05",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?\n\nContexto:\n[A2] Gestión de las adquisiciones · J. C. Aldana, p. 7–9: Ciclo: planear, ejecutar, administrar y cerrar. La comparación hacer/comprar considera costos, capacidad, competencias y calidad.",
+    "expected": "Planear, ejecutar, administrar y cerrar."
+  },
+  {
+    "case": "C05",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Cuáles son las cuatro etapas del ciclo de adquisiciones?\n\nContexto:\n[A2] Gestión de las adquisiciones · J. C. Aldana, p. 7–9: Ciclo: planear, ejecutar, administrar y cerrar. La comparación hacer/comprar considera costos, capacidad, competencias y calidad.",
+    "expected": "Planear, ejecutar, administrar y cerrar."
+  },
+  {
+    "case": "C06",
+    "version": "V1",
+    "prompt": "Responde como gerente de adquisiciones a la pregunta académica.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?",
+    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
+  },
+  {
+    "case": "C06",
+    "version": "V2",
+    "prompt": "Responde como gerente de adquisiciones usando únicamente el contexto documental adjunto. Distingue estimaciones de hechos acreditados.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?\n\nContexto:\n[A3] Gestión de las adquisiciones · J. C. Aldana, p. 11–13: Se definen categorías, ponderaciones y calificaciones, se revisan propuestas y se evalúa el desempeño. La decisión debe ser revisada por responsables.",
+    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
+  },
+  {
+    "case": "C06",
+    "version": "V3",
+    "prompt": "Responde en español en cuatro partes: conclusión, evidencia con identificadores, incertidumbre y revisión humana. Usa solo el contexto documental. Si falta evidencia, dilo. No inventes datos ni autorices operaciones. Limita el caso a análisis documental o materiales académicos no restringidos.\n\nPregunta: ¿Cómo se evalúan propuestas en un ejercicio académico de material impreso?\n\nContexto:\n[A3] Gestión de las adquisiciones · J. C. Aldana, p. 11–13: Se definen categorías, ponderaciones y calificaciones, se revisan propuestas y se evalúa el desempeño. La decisión debe ser revisada por responsables.",
+    "expected": "Definir categorías, pesos, calificaciones y revisión humana."
+  }
+]

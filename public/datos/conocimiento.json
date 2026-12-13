@@ -1,0 +1,65 @@
+[
+  {
+    "id": "F1",
+    "doc": "Tercera entrega Fresvino",
+    "page": "3–4",
+    "topic": "Alcance y evidencia",
+    "text": "El estudio distingue un piloto académico y una fase posterior condicionada. Los tres lotes y el estudio de aceptación son modelados; no acreditan ejecución física. Meta de aceptación: 70 %; escenario simulado: 83,3 %."
+  },
+  {
+    "id": "F2",
+    "doc": "Tercera entrega Fresvino",
+    "page": "5",
+    "topic": "Información y seguimiento",
+    "text": "Google Drive como repositorio; MS Project para seguimiento de línea base académica: 78 días hábiles, 31 actividades. No se acreditan avances físicos."
+  },
+  {
+    "id": "F3",
+    "doc": "Tercera entrega Fresvino",
+    "page": "6–7",
+    "topic": "Presupuesto y riesgos",
+    "text": "Presupuesto piloto estimado: 269.719 COP, no gasto comprobado. R-MP1 tiene valoración 12. No se acreditan acuerdos de suministro ni contratos. La información se presenta solo como antecedente documental."
+  },
+  {
+    "id": "F4",
+    "doc": "Tercera entrega Fresvino",
+    "page": "8–10",
+    "topic": "Cierre y transición",
+    "text": "El cierre documentado es académico. La validación real, las autorizaciones y la financiación no están acreditadas. No se puede afirmar un GO definitivo."
+  },
+  {
+    "id": "A1",
+    "doc": "Gestión de las adquisiciones · J. C. Aldana",
+    "page": "4–5",
+    "topic": "Planificación",
+    "text": "Procesos: planificar, ejecutar y controlar. La planeación considera requisitos, riesgos, cronograma y costos; produce plan, criterios, decisiones y documentos de adquisición."
+  },
+  {
+    "id": "A2",
+    "doc": "Gestión de las adquisiciones · J. C. Aldana",
+    "page": "7–9",
+    "topic": "Ciclo y hacer o comprar",
+    "text": "Ciclo: planear, ejecutar, administrar y cerrar. La comparación hacer/comprar considera costos, capacidad, competencias y calidad."
+  },
+  {
+    "id": "A3",
+    "doc": "Gestión de las adquisiciones · J. C. Aldana",
+    "page": "11–13",
+    "topic": "Evaluación de propuestas",
+    "text": "Se definen categorías, ponderaciones y calificaciones, se revisan propuestas y se evalúa el desempeño. La decisión debe ser revisada por responsables."
+  },
+  {
+    "id": "A4",
+    "doc": "Gestión de las adquisiciones · J. C. Aldana",
+    "page": "16–17",
+    "topic": "Matriz y control",
+    "text": "La matriz incluye paquete, tipo, modalidad, fecha inicial, final y presupuesto. Controlar requiere registros, revisiones, auditorías y gestión de cambios."
+  },
+  {
+    "id": "E1",
+    "doc": "Evaluación final · GGP",
+    "page": "12–13",
+    "topic": "Rúbrica",
+    "text": "Se exige un agente, investigación con LLM, iteraciones, consistencia, validación por etapas, conclusiones, dilemas éticos y compartir el agente."
+  }
+]
