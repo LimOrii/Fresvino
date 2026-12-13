@@ -1,11 +1,240 @@
 {
-  "version": "3.0",
+  "version": "6.0",
   "fuentes": [
-    {"id":"F1","titulo":"Gestión de las Adquisiciones — Juan Carlos Aldana B.","detalle":"pp. 4–7, 13, 16–17: planificación, ejecución, administración y cierre; evaluación ponderada, matriz y control."},
-    {"id":"F2","titulo":"Tercera entrega Fresvino", "detalle":"pp. 3, 6–7: estudio académico de excedentes de fresa; comparación conceptual entre canales de suministro, trazabilidad y remuneración justa. No se acreditan contratos, compras ni pruebas reales."},
-    {"id":"F3","titulo":"DANE — SIPSA", "detalle":"Fuente pública de estadísticas de precios mayoristas y abastecimiento. No mide necesariamente el precio en finca ni el valor de fruta con defectos cosméticos.","url":"https://www.dane.gov.co/index.php/estadisticas-por-tema/agropecuario/sistema-de-informacion-de-precios-sipsa"}
+    {
+      "id": "F2",
+      "titulo": "Tercera entrega Fresvino",
+      "detalle": "Estudio académico de valorización de excedentes de fresa; el informe describe un concepto de vino de fruta. No acredita compras, contratos ni ensayos reales. El aplicativo estudia la evidencia documental y los mercados como ejercicio académico."
+    },
+    {
+      "id": "F3",
+      "titulo": "DANE — SIPSA",
+      "detalle": "Fuente pública de estadísticas de precios mayoristas y abastecimiento. No mide necesariamente el precio en finca ni el valor de fruta con defectos cosméticos.",
+      "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/agropecuario/sistema-de-informacion-de-precios-sipsa"
+    },
+    {
+      "id": "F4",
+      "titulo": "FDA — Frutas y verduras frescas: selección segura",
+      "detalle": "La apariencia no garantiza la ausencia de contaminación. Las observaciones de este laboratorio no certifican inocuidad.",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/frutas-y-verduras-frescas-como-seleccionarlas-y-servirlas-de-forma-segura"
+    },
+    {
+      "id": "F5",
+      "titulo": "PMBOK, 6.ª edición: gestión de adquisiciones",
+      "detalle": "Marco conceptual: planificación, ejecución y control. En el ejercicio, el cierre se documenta como revisión administrativa."
+    },
+    {
+      "id": "F6",
+      "titulo": "Jay Heizer: dirección de producción y operaciones",
+      "detalle": "Marco conceptual de hacer o comprar: costo, capacidad, competencias y calidad."
+    }
   ],
-  "mercado": {"estado":"SIMULADO","unidad":"Índice base 100 (sin moneda)","periodos":["Ene","Feb","Mar","Abr","May","Jun"],"mayorista":[100,112,105,118,102,110],"productor":[100,106,102,108,98,104]},
-  "contrato": {"estado":"FICTICIO — ejercicio de fruta para alimentación no alcohólica","texto":"Caso A: documento didáctico de intercambio de fruta para consumo alimentario no alcohólico. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones.","criterios":["Referencia del precio","Condiciones de pago","Procedencia documentada","Verificación de calidad","Procedimiento de reclamaciones"]},
-  "calidad": [{"caso":"Tamaño irregular","estado":"Característica comercial; no certifica inocuidad"},{"caso":"Magulladura","estado":"Información insuficiente; evaluación profesional requerida"},{"caso":"Deterioro o contaminación sospechada","estado":"Alerta; no presumir aptitud"},{"caso":"Procedencia desconocida","estado":"Trazabilidad insuficiente"}]
+  "mercado": {
+    "estado": "SIMULADO",
+    "unidad": "Índice base 100 (sin moneda)",
+    "periodos": [
+      "Ene",
+      "Feb",
+      "Mar",
+      "Abr",
+      "May",
+      "Jun"
+    ],
+    "mayorista": [
+      100,
+      112,
+      105,
+      118,
+      102,
+      110
+    ],
+    "productor": [
+      100,
+      106,
+      102,
+      108,
+      98,
+      104
+    ]
+  },
+  "contrato": {
+    "estado": "FICTICIO — ejercicio documental",
+    "texto": "Caso A: registro ficticio de intercambio agrícola. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones.",
+    "criterios": [
+      "Referencia del precio verificable",
+      "Fecha de pago definida",
+      "Procedencia documentada",
+      "Verificación de calidad",
+      "Procedimiento de reclamaciones"
+    ]
+  },
+  "calidad": [
+    {
+      "caso": "Tamaño irregular",
+      "estado": "Característica comercial; no certifica inocuidad"
+    },
+    {
+      "caso": "Magulladura",
+      "estado": "Información insuficiente; evaluación profesional requerida"
+    },
+    {
+      "caso": "Deterioro o contaminación sospechada",
+      "estado": "Alerta; no presumir aptitud"
+    },
+    {
+      "caso": "Procedencia desconocida",
+      "estado": "Trazabilidad insuficiente"
+    }
+  ],
+  "simulador": {
+    "mercados": {
+      "estable": {
+        "nombre": "Mercado estable",
+        "a": [
+          100,
+          102,
+          101,
+          103,
+          104,
+          105
+        ],
+        "b": [
+          100,
+          101,
+          102,
+          102,
+          103,
+          104
+        ]
+      },
+      "escasez": {
+        "nombre": "Menor oferta (hipótesis)",
+        "a": [
+          100,
+          108,
+          117,
+          125,
+          132,
+          138
+        ],
+        "b": [
+          100,
+          104,
+          107,
+          115,
+          120,
+          122
+        ]
+      },
+      "excedente": {
+        "nombre": "Mayor oferta (hipótesis)",
+        "a": [
+          100,
+          96,
+          92,
+          88,
+          85,
+          82
+        ],
+        "b": [
+          100,
+          99,
+          96,
+          93,
+          91,
+          89
+        ]
+      }
+    },
+    "acuerdos": {
+      "A": {
+        "nombre": "Registro incompleto",
+        "texto": "Un registro académico ficticio menciona una referencia económica no identificada, una fecha de pago y la identidad de las partes. No contiene evidencia de calidad ni procedimiento de reclamaciones.",
+        "clave": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "B": {
+        "nombre": "Registro con evidencia parcial",
+        "texto": "Un registro académico ficticio identifica la referencia económica, la fecha de pago y las partes. Adjunta una descripción de controles documentales de calidad, pero no indica un procedimiento de reclamaciones.",
+        "clave": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "C": {
+        "nombre": "Registro ambiguo",
+        "texto": "Un registro académico ficticio identifica a las partes y describe un procedimiento de reclamaciones. El valor económico no tiene referencia verificable, la fecha de pago es ambigua y no hay evidencia de calidad.",
+        "clave": [
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    "criterios": [
+      "Referencia económica identificada",
+      "Fecha de pago especificada",
+      "Identidad/procedencia documentada",
+      "Control de calidad documentado",
+      "Procedimiento de reclamaciones"
+    ],
+    "preguntas": [
+      "¿Se observa moho o deterioro?",
+      "¿Hay señales o sospecha de contaminación?",
+      "¿Se observa una magulladura o deformación?",
+      "¿Falta información de procedencia o almacenamiento?"
+    ],
+    "casosCalidad": {
+      "apariencia": [
+        "no",
+        "no",
+        "si",
+        "no"
+      ],
+      "alerta": [
+        "si",
+        "no",
+        "si",
+        "no"
+      ],
+      "incierto": [
+        "no",
+        "desconocido",
+        "si",
+        "si"
+      ]
+    }
+  },
+  "fases": {
+    "fase1": {
+      "presupuesto_estimado_COP": 269719,
+      "cronograma_linea_base_dias_habiles": 78,
+      "estado": "Piloto académico: ejecución física y costos reales no acreditados"
+    },
+    "fase2": {
+      "capital_hipotetico_COP": 90000000,
+      "estado": "Escenario condicionado; financiación no aprobada, contratos no acreditados"
+    },
+    "riesgo": {
+      "id": "R-MP1",
+      "nivel_documentado": 12,
+      "descripcion": "Desabastecimiento o deterioro poscosecha; análisis documental, no prueba de operación"
+    },
+    "aceptacion": {
+      "simulada_pct": 83.3,
+      "meta_pct": 70,
+      "resultado_real": "Pendiente"
+    },
+    "fuente": "Tercera entrega Fresvino, pp. 3, 5–8."
+  }
 }

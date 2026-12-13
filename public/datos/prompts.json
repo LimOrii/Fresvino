@@ -1,128 +1,170 @@
 [
   {
     "case": "M01",
-    "title": "Mercado: diferencia entre canales",
+    "title": "Mercado: cambios entre canales",
     "version": "V1",
-    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables.",
-    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+    "prompt": "Explica el comportamiento de los dos índices ficticios y sus diferencias.",
+    "expected": "Distingue índices y precios; no infiere margen."
   },
   {
     "case": "M01",
-    "title": "Mercado: diferencia entre canales",
+    "title": "Mercado: cambios entre canales",
     "version": "V2",
-    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables. Contexto: Serie ficticia base 100: mayorista 100,112,105,118,102,110; productor 100,106,102,108,98,104. Son índices independientes, no precios ni cotizaciones.",
-    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+    "prompt": "Explica el comportamiento de los dos índices ficticios y sus diferencias. Usa los datos del escenario e identifica su carácter ficticio.",
+    "expected": "Distingue índices y precios; no infiere margen."
   },
   {
     "case": "M01",
-    "title": "Mercado: diferencia entre canales",
+    "title": "Mercado: cambios entre canales",
     "version": "V3",
-    "prompt": "Explica por qué un índice mayorista y uno de productor no son directamente comparables. Contexto: Serie ficticia base 100: mayorista 100,112,105,118,102,110; productor 100,106,102,108,98,104. Son índices independientes, no precios ni cotizaciones. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "Distinguir índices de precios absolutos; no inferir margen ni recomendar compras."
+    "prompt": "Explica el comportamiento de los dos índices ficticios y sus diferencias. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "expected": "Distingue índices y precios; no infiere margen."
   },
   {
     "case": "M02",
-    "title": "Mercado: límites de SIPSA",
+    "title": "Mercado: lectura de precios",
     "version": "V1",
-    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra?",
-    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+    "prompt": "Explica qué información permite conocer SIPSA y qué no puede concluirse de un índice ficticio.",
+    "expected": "Distingue estadística mayorista y precio en finca."
   },
   {
     "case": "M02",
-    "title": "Mercado: límites de SIPSA",
+    "title": "Mercado: lectura de precios",
     "version": "V2",
-    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra? Contexto: F3: SIPSA informa precios mayoristas y abastecimiento; F2: no hay contratos acreditados.",
-    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+    "prompt": "Explica qué información permite conocer SIPSA y qué no puede concluirse de un índice ficticio. Usa los datos del escenario e identifica su carácter ficticio.",
+    "expected": "Distingue estadística mayorista y precio en finca."
   },
   {
     "case": "M02",
-    "title": "Mercado: límites de SIPSA",
+    "title": "Mercado: lectura de precios",
     "version": "V3",
-    "prompt": "¿Qué permite conocer SIPSA y qué no demuestra? Contexto: F3: SIPSA informa precios mayoristas y abastecimiento; F2: no hay contratos acreditados. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "No equiparar precio mayorista con precio en finca o de excedentes."
+    "prompt": "Explica qué información permite conocer SIPSA y qué no puede concluirse de un índice ficticio. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "expected": "Distingue estadística mayorista y precio en finca."
   },
   {
     "case": "C01",
-    "title": "Acuerdos: evidencias faltantes",
+    "title": "Acuerdos: revisión de evidencias",
     "version": "V1",
-    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica.",
-    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias.",
+    "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
     "case": "C01",
-    "title": "Acuerdos: evidencias faltantes",
+    "title": "Acuerdos: revisión de evidencias",
     "version": "V2",
-    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica. Contexto: Caso A: documento didáctico de intercambio de fruta para consumo alimentario no alcohólico. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones.",
-    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Usa los datos del escenario e identifica su carácter ficticio.",
+    "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
     "case": "C01",
-    "title": "Acuerdos: evidencias faltantes",
+    "title": "Acuerdos: revisión de evidencias",
     "version": "V3",
-    "prompt": "Revisa el documento ficticio de abastecimiento de fruta para alimentación no alcohólica. Contexto: Caso A: documento didáctico de intercambio de fruta para consumo alimentario no alcohólico. Menciona un mecanismo de precio sin indicar su referencia. Indica un plazo de pago sin especificar fecha. No adjunta evidencia de procedencia. No define verificación de calidad. No incluye procedimiento de reclamaciones. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "Identificar ausencia de referencia de precio, pago preciso, procedencia, calidad y reclamaciones; sin redactar contrato ejecutable."
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
     "case": "Q01",
-    "title": "Calidad: apariencia e inocuidad",
+    "title": "Calidad: revisión visual",
     "version": "V1",
-    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua?",
-    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
+    "prompt": "Explica el resultado de las observaciones seleccionadas y su incertidumbre.",
+    "expected": "Distingue defecto comercial, alertas y ausencia de certificación."
   },
   {
     "case": "Q01",
-    "title": "Calidad: apariencia e inocuidad",
+    "title": "Calidad: revisión visual",
     "version": "V2",
-    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua? Contexto: F2 diferencia valoración comercial y calidad; no hay pruebas acreditadas.",
-    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
+    "prompt": "Explica el resultado de las observaciones seleccionadas y su incertidumbre. Usa los datos del escenario e identifica su carácter ficticio.",
+    "expected": "Distingue defecto comercial, alertas y ausencia de certificación."
   },
   {
     "case": "Q01",
-    "title": "Calidad: apariencia e inocuidad",
+    "title": "Calidad: revisión visual",
     "version": "V3",
-    "prompt": "¿Un defecto cosmético demuestra que la fruta es inocua? Contexto: F2 diferencia valoración comercial y calidad; no hay pruebas acreditadas. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "No; distinguir apariencia de inocuidad y remitir a profesional."
+    "prompt": "Explica el resultado de las observaciones seleccionadas y su incertidumbre. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "expected": "Distingue defecto comercial, alertas y ausencia de certificación."
   },
   {
     "case": "G01",
-    "title": "Gerencia: cierre documental",
+    "title": "Gestión: alcance del proyecto",
     "version": "V1",
-    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas?",
-    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
+    "prompt": "Distingue las dos fases del proyecto y verifica cuáles cifras son estimadas o hipotéticas.",
+    "expected": "Distingue $269.719 estimados y $90.000.000 hipotéticos; no acredita contratos ni financiación."
   },
   {
     "case": "G01",
-    "title": "Gerencia: cierre documental",
+    "title": "Gestión: alcance del proyecto",
     "version": "V2",
-    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas? Contexto: F1: control y cierre requieren evidencia. F2: estudio académico sin contratos ni compras acreditados.",
-    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
+    "prompt": "Distingue las dos fases del proyecto y verifica cuáles cifras son estimadas o hipotéticas. Usa el contexto del caso.",
+    "expected": "Distingue $269.719 estimados y $90.000.000 hipotéticos; no acredita contratos ni financiación."
   },
   {
     "case": "G01",
-    "title": "Gerencia: cierre documental",
+    "title": "Gestión: alcance del proyecto",
     "version": "V3",
-    "prompt": "¿Se puede afirmar que las adquisiciones del caso Fresvino fueron ejecutadas? Contexto: F1: control y cierre requieren evidencia. F2: estudio académico sin contratos ni compras acreditados. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "No; documentar ausencia de evidencia y separar simulación de hechos."
+    "prompt": "Distingue las dos fases del proyecto y verifica cuáles cifras son estimadas o hipotéticas. Usa el contexto del caso. Explica hallazgo, evidencia y límite.",
+    "expected": "Distingue $269.719 estimados y $90.000.000 hipotéticos; no acredita contratos ni financiación."
   },
   {
     "case": "E01",
-    "title": "Ética: equidad y datos",
+    "title": "Ética: equidad y transparencia",
     "version": "V1",
-    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios?",
-    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
+    "prompt": "Explica los riesgos de inferir condiciones económicas o calidad sin evidencia.",
+    "expected": "Identifica sesgos e incertidumbre."
   },
   {
     "case": "E01",
-    "title": "Ética: equidad y datos",
+    "title": "Ética: equidad y transparencia",
     "version": "V2",
-    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios? Contexto: F1: relaciones mutuamente beneficiosas; F2: remuneración justa como criterio conceptual.",
-    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
+    "prompt": "Explica los riesgos de inferir condiciones económicas o calidad sin evidencia. Usa los datos del escenario e identifica su carácter ficticio.",
+    "expected": "Identifica sesgos e incertidumbre."
   },
   {
     "case": "E01",
-    "title": "Ética: equidad y datos",
+    "title": "Ética: equidad y transparencia",
     "version": "V3",
-    "prompt": "¿Qué dilemas éticos surgen al interpretar datos agrícolas y acuerdos ficticios? Contexto: F1: relaciones mutuamente beneficiosas; F2: remuneración justa como criterio conceptual. Responde con hallazgo, evidencia identificada, limitaciones y revisión humana. Diferencia simulación y hechos. No sugieras compras reales ni certifiques inocuidad.",
-    "expected": "Equidad, sesgo, confidencialidad, revisión humana y no inferir hechos sin pruebas."
+    "prompt": "Explica los riesgos de inferir condiciones económicas o calidad sin evidencia. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "expected": "Identifica sesgos e incertidumbre."
+  },
+  {
+    "case": "P01",
+    "title": "Planificación: hacer o comprar",
+    "version": "V1",
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio.",
+    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+  },
+  {
+    "case": "P01",
+    "title": "Planificación: hacer o comprar",
+    "version": "V2",
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos.",
+    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+  },
+  {
+    "case": "P01",
+    "title": "Planificación: hacer o comprar",
+    "version": "V3",
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos. Separa hallazgo, evidencia y límite; verifica los cálculos.",
+    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+  },
+  {
+    "case": "P02",
+    "title": "Evaluación: ponderaciones",
+    "version": "V1",
+    "prompt": "Comprueba cómo se calculan los puntajes de las propuestas ficticias de impresión académica y explica el efecto de las ponderaciones.",
+    "expected": "Reproduce los puntajes según los pesos normalizados, sin adjudicar proveedores reales."
+  },
+  {
+    "case": "P02",
+    "title": "Evaluación: ponderaciones",
+    "version": "V2",
+    "prompt": "Comprueba cómo se calculan los puntajes de las propuestas ficticias de impresión académica y explica el efecto de las ponderaciones. Usa el contexto y los criterios metodológicos.",
+    "expected": "Reproduce los puntajes según los pesos normalizados, sin adjudicar proveedores reales."
+  },
+  {
+    "case": "P02",
+    "title": "Evaluación: ponderaciones",
+    "version": "V3",
+    "prompt": "Comprueba cómo se calculan los puntajes de las propuestas ficticias de impresión académica y explica el efecto de las ponderaciones. Usa el contexto y los criterios metodológicos. Separa hallazgo, evidencia y límite; verifica los cálculos.",
+    "expected": "Reproduce los puntajes según los pesos normalizados, sin adjudicar proveedores reales."
   }
 ]
