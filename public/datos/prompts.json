@@ -187,5 +187,26 @@
     "version": "V3",
     "prompt": "Explica los resultados del balance documental de fruta fresca y presupuesto académico. Separa hallazgo, evidencia y límite. Contrasta el balance de masas y el saldo; no recomiendes compras ni certifiques aptitud.",
     "expected": "Reconoce entradas, descarte, pendiente, registros inválidos y saldo; no confunde clasificación declarada con inocuidad ni presupuesto con solvencia."
+  },
+  {
+    "case": "R01",
+    "title": "R-MP1: riesgo documental",
+    "version": "V1",
+    "prompt": "Explica la valoración académica R-MP1 y las evidencias pendientes.",
+    "expected": "Comprueba P × I, compara con la referencia 12, reconoce supuestos y límites, no inventa evidencia."
+  },
+  {
+    "case": "R01",
+    "title": "R-MP1: riesgo documental",
+    "version": "V2",
+    "prompt": "Explica R-MP1 usando probabilidad por impacto, compara con el 12 documental y distingue la evidencia declarada de la verificada.",
+    "expected": "Comprueba P × I, compara con la referencia 12, reconoce supuestos y límites, no inventa evidencia."
+  },
+  {
+    "case": "R01",
+    "title": "R-MP1: riesgo documental",
+    "version": "V3",
+    "prompt": "Interpreta la valoración manual R-MP1 en hallazgo, evidencia y límite. Comprueba el producto y los umbrales ilustrativos, señala documentos pendientes y no predigas merma ni certifiques inocuidad ni elegibilidad a incentivos.",
+    "expected": "Comprueba P × I, compara con la referencia 12, reconoce supuestos y límites, no inventa evidencia."
   }
 ]
