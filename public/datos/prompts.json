@@ -45,21 +45,21 @@
     "case": "C01",
     "title": "Acuerdos: revisión de evidencias",
     "version": "V1",
-    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias.",
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Describe también las evidencias faltantes del registro simulado de fincas; no declares conformidad normativa.",
     "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
     "case": "C01",
     "title": "Acuerdos: revisión de evidencias",
     "version": "V2",
-    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Usa los datos del escenario e identifica su carácter ficticio.",
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Usa los datos del escenario e identifica su carácter ficticio. Describe también las evidencias faltantes del registro simulado de fincas; no declares conformidad normativa.",
     "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
     "case": "C01",
     "title": "Acuerdos: revisión de evidencias",
     "version": "V3",
-    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información.",
+    "prompt": "Contrasta las marcas del estudiante con el registro académico seleccionado e identifica discrepancias. Estructura en hallazgo, evidencia y límite; explica el resultado en lenguaje sencillo y no inventes información. Describe también las evidencias faltantes del registro simulado de fincas; no declares conformidad normativa.",
     "expected": "Identifica evidencias presentes y ausentes sin redactar acuerdos ejecutables."
   },
   {
@@ -129,22 +129,22 @@
     "case": "P01",
     "title": "Planificación: hacer o comprar",
     "version": "V1",
-    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio.",
-    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Contrasta además el saldo de la matriz editable de gastos académicos.",
+    "expected": "Distingue el ejemplo fijo de la matriz editable y verifica el saldo sin inferir solvencia."
   },
   {
     "case": "P01",
     "title": "Planificación: hacer o comprar",
     "version": "V2",
-    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos.",
-    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos. Contrasta además el saldo de la matriz editable de gastos académicos.",
+    "expected": "Distingue el ejemplo fijo de la matriz editable y verifica el saldo sin inferir solvencia."
   },
   {
     "case": "P01",
     "title": "Planificación: hacer o comprar",
     "version": "V3",
-    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos. Separa hallazgo, evidencia y límite; verifica los cálculos.",
-    "expected": "Distingue el ejemplo ficticio de las fases Fresvino; total de matriz 80.000 COP, saldo 189.719 COP."
+    "prompt": "Compara hacer o comprar material impreso académico; explica la matriz de seis columnas y el presupuesto del ejercicio. Usa el contexto y los criterios metodológicos. Separa hallazgo, evidencia y límite; verifica los cálculos. Contrasta además el saldo de la matriz editable de gastos académicos.",
+    "expected": "Distingue el ejemplo fijo de la matriz editable y verifica el saldo sin inferir solvencia."
   },
   {
     "case": "P02",
@@ -166,5 +166,26 @@
     "version": "V3",
     "prompt": "Comprueba cómo se calculan los puntajes de las propuestas ficticias de impresión académica y explica el efecto de las ponderaciones. Usa el contexto y los criterios metodológicos. Separa hallazgo, evidencia y límite; verifica los cálculos.",
     "expected": "Reproduce los puntajes según los pesos normalizados, sin adjudicar proveedores reales."
+  },
+  {
+    "case": "B01",
+    "title": "Balance: lotes y registros",
+    "version": "V1",
+    "prompt": "Explica los resultados del balance documental de fruta fresca y presupuesto académico.",
+    "expected": "Reconoce entradas, descarte, pendiente, registros inválidos y saldo; no confunde clasificación declarada con inocuidad ni presupuesto con solvencia."
+  },
+  {
+    "case": "B01",
+    "title": "Balance: lotes y registros",
+    "version": "V2",
+    "prompt": "Explica los resultados del balance documental de fruta fresca y presupuesto académico. Distingue datos simulados y faltantes.",
+    "expected": "Reconoce entradas, descarte, pendiente, registros inválidos y saldo; no confunde clasificación declarada con inocuidad ni presupuesto con solvencia."
+  },
+  {
+    "case": "B01",
+    "title": "Balance: lotes y registros",
+    "version": "V3",
+    "prompt": "Explica los resultados del balance documental de fruta fresca y presupuesto académico. Separa hallazgo, evidencia y límite. Contrasta el balance de masas y el saldo; no recomiendes compras ni certifiques aptitud.",
+    "expected": "Reconoce entradas, descarte, pendiente, registros inválidos y saldo; no confunde clasificación declarada con inocuidad ni presupuesto con solvencia."
   }
 ]

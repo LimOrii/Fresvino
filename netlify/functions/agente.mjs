@@ -18,7 +18,7 @@ export async function handle(request,env=process.env,send=fetch){
  if(request.method!=='POST')return json({error:'Método no permitido'},405);
  if(request.headers.get('origin')&&request.headers.get('origin')!==new URL(request.url).origin)return json({error:'Origen no autorizado'},403);
  if(env.DEMO_CODE&&request.headers.get('x-demo-code')!==env.DEMO_CODE)return json({error:'Código de demostración incorrecto o faltante'},401);
- let input;try{const raw=await request.text();if(raw.length>1500)return json({error:'Solicitud demasiado grande'},413);input=JSON.parse(raw)}catch{return json({error:'JSON inválido'},400)}
+ let input;try{const raw=await request.text();if(raw.length>12000)return json({error:'Solicitud demasiado grande'},413);input=JSON.parse(raw)}catch{return json({error:'JSON inválido'},400)}
  const {case_id,version,provider: id='openai'}=input||{};
  if(!Object.hasOwn(models,id))return json({error:'Modelo no permitido'},400);
  const c=cases.find(x=>x.case===case_id&&x.version===version);if(!c)return json({error:'Caso o versión no válidos'},400);

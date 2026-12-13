@@ -1,20 +1,13 @@
-# Fresvino Agro Intelligence · By Daniela · V6
+# Fresvino Agro Intelligence · V7
+Prototipo académico de gerencia de adquisiciones. Datos ficticios, no ejecuta operaciones comerciales ni producción de bebidas. Los ejercicios de fruta fresca son balances documentales y la matriz monetaria es de materiales académicos. No acredita inocuidad ni solvencia.
 
-Laboratorio académico de gerencia de adquisiciones y análisis documental. Conserva mercado (índices ficticios), acuerdos ficticios y observaciones de calidad. No realiza compras ni certifica aptitud. Los ejemplos de cálculo de compras se limitan a materiales académicos.
+## Actualización
+Extrae el ZIP en una carpeta temporal y copia su contenido sobre el repositorio local, conservando `.git`. Ejecuta `git add -A`, `git commit -m "Fresvino V7 - registros y laboratorio"`, `git push origin main`. Netlify publica `public` y despliega `netlify/functions/agente.mjs`. No cambies variables existentes. Verifica conexión desde Agente IA; no guardes claves en el HTML. El saldo oficial está en Netlify. DEMO_CODE opcional limita acceso.
 
-## Publicación
-1. Descomprime y reemplaza el contenido del repositorio local, conservando `.git`.
-2. Ejecuta `git add -A`, `git commit -m "Fresvino V6 - agente y laboratorio"`, `git push origin main`.
-3. Netlify publica `public` y despliega `netlify/functions/agente.mjs` según `netlify.toml`.
-4. Verifica AI Gateway desde el sitio y ejecuta una prueba real. No introduzcas claves en el HTML. Puedes configurar DEMO_CODE en el servidor para limitar el acceso a consultas; el límite por IP también está configurado. El saldo oficial se consulta en Netlify.
-
-## Demostración
-- Mercado: modifica una situación, interpreta índices ficticios, no cotizaciones.
-- Acuerdos: marca evidencias de registros ficticios y contrasta con clave.
-- Calidad: compara magulladura, alerta e incertidumbre; no determina aptitud.
-- Laboratorio: dos fases documentales, ejemplo de hacer/comprar de impresión académica, matriz de seis columnas, ponderaciones y seis pruebas de estrés.
-- Agente: V1 y V2 reciben evidencia directa; V3 usa el modelo para seleccionar 1–3 herramientas de un catálogo controlado y valida que incluya la herramienta central. El servidor obtiene los resultados deterministas y solicita una explicación. Si la selección falla, no se simula éxito. El historial guarda prompts, trazas y revisión humana. V3 requiere dos llamadas; el costo estimado suma las dos cuando hay métricas disponibles.
-- Validación: usa mismo caso, escenario y modelo para V1/V2/V3. No atribuyas diferencias exclusivamente al prompt: V3 también cambia la arquitectura. Repite y exporta JSON. La tabla muestra solo registros guardados en este navegador.
-
-## Pruebas
-`npm test` (Node 22): 25 pruebas locales con transporte simulado. `python tests/test_browser.py`: 20 pruebas con Chromium y sustitutos de fetch/localStorage. No demuestran inferencia real ni disponibilidad de proveedores. Los créditos son estimados, no saldo de cuenta; las solicitudes fallidas no se incluyen.
+## Uso
+- Mercado: índices ficticios base 100, no cotizaciones.
+- Acuerdos: registro local editable de fincas y proveedores ficticios, fecha de fin, vendido e ingreso, útil declarado, descarte, pendiente y estado de evidencia. Máximo 12 filas. El lote editable tiene porcentajes manuales; temporada es una etiqueta. Referencias NTC/ISO con estado de revisión e iniciativas. Conserva contraste de evidencias original.
+- Calidad: observaciones visuales y alertas; no determina aptitud.
+- Laboratorio: matriz editable de materiales académicos, cantidades, unidades, COP por unidad, total, saldo y un criterio adicional renombrable; máximo 12 filas. Se conservan los ejemplos fijos de fases, hacer/comprar, ponderaciones y pruebas de estrés.
+- Agente: 27 prompts (9 casos por 3 versiones). V3 selecciona 1–3 herramientas del catálogo y recibe sus resultados; no se envían nombres de fincas ni notas del registro. El historial y los datos se guardan localmente, no sincronizan. Exporta JSON como respaldo. No se incluyen precios reales ni predicciones de merma ni incentivos no verificados.
+- Pruebas: `npm test` y `python tests/test_browser.py`. Transporte simulado; prueba de inferencia real pendiente en Netlify. Los créditos mostrados son estimados, no saldo oficial.
